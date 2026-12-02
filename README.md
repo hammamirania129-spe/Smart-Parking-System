@@ -42,7 +42,7 @@ Parts were modeled in SolidWorks, exported as DXF and prepared for laser cutting
 
 ## 💻 EMBEDDED PROGRAMMING
 
-The Arduino program handles sensor inputs, parking availability and actuator outputs. Original code screenshots from the internship report are available in [documentation/code-screenshots](documentation/code-screenshots/). The original editable Arduino sketch is not included.
+The Arduino program handles sensor inputs, parking availability and actuator outputs. The editable [Arduino sketch](arduino/arduino.ino) was reconstructed from the internship report screenshots. Missing exit logic and cropped portions were restored; the reconstructed version has not been hardware-tested.
 
 ## 🚘 FINAL PROTOTYPE
 
